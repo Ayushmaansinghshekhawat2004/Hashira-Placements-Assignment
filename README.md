@@ -1,8 +1,4 @@
 # Hashira-Placements-Assignment
-Sure 👍 here’s a compact version of the approach that you can copy–paste directly:
-
----
-
 Approach:
 
 * Parse the JSON input and extract `n`, `k`, and the given points.
